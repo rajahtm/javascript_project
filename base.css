@@ -1,0 +1,28 @@
+body{
+    background-color: rgb(229, 240, 240);
+    padding: 0px;
+    border: 0px;
+}
+.div-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 200px;
+    margin-bottom: 200px;
+    background-color: rgb(213, 183, 240);
+    border-radius: 10px;
+    border-color: rgb(24, 226, 226);
+    border-bottom: 5px;
+}
+a{
+    background-color: chartreuse;
+    text-align: center;
+    padding: 30px;
+    text-decoration: none;
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 10px;
+    
+
+}

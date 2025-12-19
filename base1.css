@@ -1,0 +1,116 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* Body */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Quiz Container */
+.quiz-container {
+    background: #ffffff;
+    width: 420px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+/* Timer */
+#time {
+    font-size: 18px;
+    font-weight: bold;
+    color: #e63946;
+    margin-bottom: 15px;
+}
+
+/* Question */
+#questions {
+    font-size: 20px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Options */
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Option Buttons */
+.option {
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: 2px solid #1d2671;
+    background: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.option:hover {
+    background: #1d2671;
+    color: #ffffff;
+    transform: scale(1.03);
+}
+
+/* Result Text */
+#totalscore {
+    font-size: 18px;
+    font-weight: bold;
+    color: #1d2671;
+    margin-top: 15px;
+}
+
+#result {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2a9d8f;
+}
+
+/* Restart Button */
+#restart {
+    display: none;
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 10px;
+    border: none;
+    background: #c33764;
+    color: #ffffff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#restart:hover {
+    background: #1d2671;
+}
+
+/* Start Button */
+#start {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 16px;
+    border-radius: 10px;
+    border: none;
+    background: #1d2671;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#start:hover {
+    background: #c33764;
+}
